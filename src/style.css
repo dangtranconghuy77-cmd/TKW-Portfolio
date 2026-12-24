@@ -290,7 +290,7 @@ ol {
 
 .avatar {
     width: 190px;
-    height: 190px;
+    height: auto;
 
     object-fit: cover;
 
@@ -493,6 +493,18 @@ small {
     font-weight: bold;
 }
 
+/* THONG BAO NOI KHI GUI BIEU MAU */
+
+#thongbao-noi {
+    max-width: 360px;
+    text-align: center;
+}
+
+#thongbao-noi form {
+    align-items: center;
+    margin: 0 auto;
+}
+
 
 /* =====================================
    12. FOOTER
@@ -544,7 +556,7 @@ footer a {
 
     .avatar {
         width: 260px;
-        height: 260px;
+        height: auto;
     }
 
     .luoi {
@@ -587,6 +599,21 @@ footer a {
 
     #ky-nang .luoi {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media only screen and (min-width: 1024px) {
+
+    #lien-he {
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        gap: 32px;
+        align-items: start;
+    }
+
+    #lien-he form {
+        margin-top: 0;
     }
 
 }

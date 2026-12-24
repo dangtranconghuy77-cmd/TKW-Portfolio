@@ -29,7 +29,7 @@
     <p>Tôi là fresher định hướng SOC Analyst, đang rèn luyện kỹ năng giám sát cảnh báo, phân tích log và xử lý sự cố, với mong muốn góp phần bảo vệ hệ thống của doanh nghiệp.</p>
     <p class="hang"><a href="#du-an" class="nut">Xem dự án</a> <a href="#lien-he" class="nut phu">Liên hệ</a></p>
   </div>
-  <img class="avatar" src="images/avatar.svg" alt="avatar">
+  <img class="avatar" src="avt.jpg" alt="avatar">
 </section>
 
 <section id="gioi-thieu">
@@ -59,6 +59,7 @@
       <li><b>Làm việc nhóm</b>: Phối hợp thực hiện các bài lab tại trường.</li>
       <li><b>Viết báo cáo</b>: Trình bày kết quả bài tập và thực hành môn học.</li>
       <li><b>Quản lý thời gian</b>: Lập kế hoạch và hoàn thành nhiệm vụ học tập.</li>
+      <li><b>Trình độ ngoại ngữ</b>: Tiếng Anh B2</li>
     </ul></article>
   </div>
 </section>
@@ -72,7 +73,7 @@
   </p>
   <div class="luoi">
     <article class="the du-an" data-nhom="web">
-      <img src="images/duan.svg" alt="Minh họa website portfolio">
+      <img src="minhhoa1.png" alt="Minh họa website portfolio">
       <h3>Website portfolio cá nhân</h3>
       <p>Mục tiêu: giới thiệu năng lực và dự án.</p>
       <p>Công nghệ: HTML, CSS, JavaScript</p>
@@ -91,7 +92,6 @@
       <h3>[Dự án phân tích log đăng nhập]</h3>
       <p>Mục tiêu: [điền]</p>
       <p>Công nghệ: [điền]</p>
-      <p>Vai trò: [điền]</p>
       <p><a href="https://github.com/ten-cua-ban/phan-tich-log" target="_blank">Mã nguồn</a></p>
       <button type="button" class="nut xem">Xem chi tiết</button>
       <template>
@@ -104,7 +104,6 @@
       <h3>[Dự án phân tích gói tin]</h3>
       <p>Mục tiêu: [điền]</p>
       <p>Công nghệ: [điền]</p>
-      <p>Vai trò: [điền]</p>
       <p><a href="https://github.com/ten-cua-ban/phan-tich-goi-tin" target="_blank">Mã nguồn</a></p>
       <button type="button" class="nut xem">Xem chi tiết</button>
       <template>
@@ -129,9 +128,14 @@
 </section>
 
 <section id="lien-he">
+  <div class="lh-thongtin">
   <h2>Liên hệ</h2>
-  <p>Email: <a href="mailto:email@example.com">dangtranconghuy77@gmail.com</a></p>
+  <p>🖂: <a href="mailto:dangtranconghuy77@gmail.com" target="_blank">dangtranconghuy77@gmail.com</a></p>
+  <p>ⓕ: <a href="https://www.facebook.com/angtranconghuy/" target="_blank">Đặng Trần Công Huy</a></p>
+  <p>TikTok: <a href="https://www.tiktok.com/@akao_akito?lang=vi-VN" target="_blank">haniel.</a></p>
   <p><a href="https://github.com/dangtranconghuy77-cmd" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/huy-dang-8521a7458/" target="_blank">LinkedIn</a></p>
+  <p class="hang"><a href="cv/CV.pdf" download class="nut">Tải CV</a></p>
+  </div>
   <form id="bieu-mau" novalidate>
     <label for="hoten">Họ tên</label><input type="text" id="hoten"><small></small>
     <label for="email">Email</label><input type="email" id="email"><small></small>
@@ -140,6 +144,13 @@
     <button type="submit" class="nut">Gửi</button>
     <p id="thongbao" role="status"></p>
   </form>
+  <dialog id="thongbao-noi" aria-labelledby="tb-tieude">
+  <h3 id="tb-tieude"></h3>
+  <p id="tb-noidung"></p>
+  <form method="dialog">
+    <button type="submit" class="nut">Đóng</button>
+  </form>
+</dialog>
 </section>
 </main>
 <footer>

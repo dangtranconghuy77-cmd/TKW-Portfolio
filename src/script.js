@@ -1,4 +1,3 @@
-
 "use strict";
 const $ = (s) => document.querySelector(s);
 
@@ -107,9 +106,11 @@ function guiBieuMau(e) {
         }
     });
 
-    $("#thongbao").textContent = hopLe
-        ? "Dữ liệu đã nhập hợp lệ. Đây là biểu mẫu mô phỏng, thông tin chưa được gửi."
-        : "";
+    $("#tb-tieude").textContent = hopLe ? "✅ Thành công" : "⚠️ Chưa gửi được";
+    $("#tb-noidung").textContent = hopLe
+        ? "Dữ liệu đã nhập hợp lệ."
+        : "Vui lòng kiểm tra lại các ô đang báo lỗi.";
+    $("#thongbao-noi").showModal();
 }
 
 $("#bieu-mau").addEventListener("submit", guiBieuMau);
