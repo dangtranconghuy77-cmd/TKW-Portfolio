@@ -1,0 +1,592 @@
+/* =====================================
+   1. KHAI BAO BIEN MAU SAC
+===================================== */
+
+:root {
+    --nen: #0F172A;
+    --the: #172036;
+    --the-hover: #202C43;
+    --chu: #FFFFFF;
+    --chu-phu: #CBD5E1;
+    --nhan: #4F46E5;
+    --vien: #293650;
+}
+
+/* GIAO DIEN SANG */
+
+body.sang {
+    --nen: #FFFFFF;
+    --the: #F1F2F9;
+    --the-hover: #E2E5EF;
+    --chu: #0F172A;
+    --chu-phu: #475569;
+    --vien: #D5D9E5;
+}
+
+
+/* =====================================
+   2. CAU HINH CHUNG
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--chu);
+
+    background-color: var(--nen);
+    background-image: url("images/luoi.svg");
+    background-repeat: repeat;
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    color: var(--chu);
+    transition: color 0.3s;
+}
+
+
+/* =====================================
+   3. HEADER VA MENU
+   MOBILE: MENU DOC, CO THE THU GON
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 16px;
+
+    background-color: var(--nen);
+    border-bottom: 2px solid var(--nhan);
+
+    transition: background-color 0.3s;
+}
+
+/* LOGO */
+
+.logo {
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--chu);
+}
+
+.logo:hover {
+    color: var(--nhan);
+}
+
+/* MENU */
+
+nav {
+    display: none;
+
+    width: 100%;
+
+    flex-direction: column;
+    gap: 12px;
+
+    padding-top: 12px;
+}
+
+nav.mo {
+    display: flex;
+}
+
+nav a {
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--nhan);
+}
+
+
+/* =====================================
+   4. BUTTON VA FORM
+===================================== */
+
+button,
+input,
+textarea {
+    font: inherit;
+    color: var(--chu);
+
+    background-color: var(--the);
+
+    border: 2px solid var(--nhan);
+    border-radius: 8px;
+
+    padding: 8px 14px;
+
+    transition: background-color 0.3s,
+                color 0.3s,
+                transform 0.3s;
+}
+
+button,
+.nut {
+    cursor: pointer;
+}
+
+/* NUT CHINH */
+
+.nut,
+.loc.chon {
+    display: inline-block;
+
+    color: #FFFFFF;
+    background-color: var(--nhan);
+
+    border: 2px solid var(--nhan);
+    border-radius: 8px;
+
+    padding: 9px 16px;
+
+    text-decoration: none;
+
+    transition: background-color 0.3s,
+                transform 0.3s,
+                box-shadow 0.3s;
+}
+
+/* NUT PHU */
+
+.nut.phu {
+    background-color: transparent;
+    color: var(--chu);
+}
+
+/* HOVER BUTTON */
+
+.nut:hover,
+button:hover {
+    transform: translateY(-2px);
+}
+
+.nut:not(.phu):hover {
+    background-color: #3730A3;
+}
+
+.nut.phu:hover {
+    background-color: var(--the-hover);
+    color: var(--chu);
+}
+
+/* LIEN KET */
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   5. CAC SECTION
+   MOBILE: KHOANG CACH VA CHU NHO HON
+===================================== */
+
+section,
+footer {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 40px 16px;
+}
+
+h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+p {
+    color: var(--chu-phu);
+}
+
+ul,
+ol {
+    padding-left: 20px;
+}
+
+/* CAC HANG NUT */
+
+.hang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   6. HERO SECTION
+   MOBILE: NOI DUNG VA ANH XEP DOC
+===================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 32px;
+    align-items: center;
+
+    min-height: 80vh;
+}
+
+/* VAI TRO */
+
+.vai-tro {
+    display: inline-block;
+
+    margin: 12px 0;
+
+    font-size: 1.25rem;
+    font-weight: bold;
+
+    color: var(--nhan);
+
+    border-bottom: 4px solid var(--nhan);
+}
+
+/* ANH DAI DIEN */
+
+.avatar {
+    width: 190px;
+    height: 190px;
+
+    object-fit: cover;
+
+    justify-self: center;
+
+    border: 4px solid var(--nhan);
+    border-radius: 16px;
+
+    transition: transform 0.3s;
+}
+
+.avatar:hover {
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   7. CAC BOX NOI DUNG
+   MOBILE: MOI BOX NAM TREN MOT HANG
+===================================== */
+
+.luoi {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+
+    margin-top: 20px;
+}
+
+/* BOX */
+
+.the {
+    padding: 20px;
+
+    background-color: var(--the);
+
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+
+    transition: background-color 0.3s,
+                border-color 0.3s,
+                transform 0.3s,
+                box-shadow 0.3s;
+}
+
+/* HOVER BOX */
+
+.the:hover {
+    background-color: var(--the-hover);
+
+    border-color: var(--nhan);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ANH TRONG BOX */
+
+.the img {
+    display: block;
+
+    width: 100%;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+}
+
+/* AN CAC PHAN TU */
+
+.an {
+    display: none;
+}
+
+
+/* =====================================
+   8. DU AN
+===================================== */
+
+.du-an {
+    overflow: hidden;
+}
+
+.du-an h3 {
+    color: var(--chu);
+}
+
+.du-an a {
+    color: var(--nhan);
+    font-weight: bold;
+}
+
+.loc {
+    cursor: pointer;
+}
+
+.loc.chon {
+    color: #FFFFFF;
+    background-color: var(--nhan);
+}
+
+
+/* =====================================
+   9. HOP THOAI DU AN
+===================================== */
+
+dialog {
+    margin: auto;
+
+    width: 90%;
+    max-width: 560px;
+    max-height: 85vh;
+
+    padding: 24px;
+
+    overflow-y: auto;
+
+    color: var(--chu);
+    background-color: var(--the);
+
+    border: 2px solid var(--nhan);
+    border-radius: 12px;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+dialog h3 {
+    color: var(--chu);
+    margin-bottom: 15px;
+}
+
+dialog p {
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   10. MOC THOI GIAN
+===================================== */
+
+.moc {
+    list-style: none;
+
+    border-left: 3px solid var(--nhan);
+}
+
+.moc li {
+    margin-bottom: 24px;
+    padding-left: 15px;
+}
+
+.moc h3 {
+    color: var(--chu);
+}
+
+
+/* =====================================
+   11. FORM LIEN HE
+===================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    max-width: 560px;
+    margin-top: 20px;
+}
+
+form label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    background-color: var(--the);
+    color: var(--chu);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--chu-phu);
+}
+
+textarea {
+    resize: vertical;
+}
+
+small {
+    min-height: 22px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+
+    border-top: 2px solid var(--nhan);
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: var(--nhan);
+}
+
+
+/* =====================================
+   13. TABLET
+   TU 768PX: MO RONG THANH 2 COT
+===================================== */
+
+@media only screen and (min-width: 768px) {
+
+    header {
+        padding: 12px 24px;
+    }
+
+    section,
+    footer {
+        padding: 56px 24px;
+    }
+
+    .hero {
+        grid-template-columns: 3fr 2fr;
+        min-height: 80vh;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    .avatar {
+        width: 260px;
+        height: 260px;
+    }
+
+    .luoi {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nut {
+        padding: 10px 22px;
+    }
+
+}
+
+
+/* =====================================
+   14. DESKTOP
+   TU 1024PX: MENU NGANG, BOX 3 COT
+===================================== */
+
+@media only screen and (min-width: 1024px) {
+
+    #nut-menu {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+
+        width: auto;
+
+        flex-direction: row;
+        align-items: center;
+
+        gap: 20px;
+        padding: 0;
+    }
+
+    .luoi {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #ky-nang .luoi {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}

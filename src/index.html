@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio cá nhân của một fresher SOC Analyst">
+<title>Portfolio SOC Analyst</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#trang-chu" class="logo">Đặng Trần Công Huy - SOC Analyst</a>
+  <button type="button" id="nut-menu" aria-expanded="false" aria-controls="menu">Mở menu</button>
+  <nav id="menu">
+    <a href="#trang-chu">Trang chủ</a>
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#ky-nang">Kỹ năng</a>
+    <a href="#du-an">Dự án</a>
+    <a href="#lien-he">Liên hệ</a>
+    <a href="cv/CV.pdf" download>Tải CV</a>
+    <button type="button" id="nut-giaodien">🔅</button>
+  </nav>
+</header>
+<main>
+<section id="trang-chu" class="hero">
+  <div>
+    <h1>Đặng Trần Công Huy</h1>
+    <p class="vai-tro">Fresher SOC Analyst</p>
+    <p>Tôi là fresher định hướng SOC Analyst, đang rèn luyện kỹ năng giám sát cảnh báo, phân tích log và xử lý sự cố, với mong muốn góp phần bảo vệ hệ thống của doanh nghiệp.</p>
+    <p class="hang"><a href="#du-an" class="nut">Xem dự án</a> <a href="#lien-he" class="nut phu">Liên hệ</a></p>
+  </div>
+  <img class="avatar" src="images/avatar.svg" alt="avatar">
+</section>
+
+<section id="gioi-thieu">
+  <h2>Giới thiệu bản thân</h2>
+  <p>Tôi đang theo học ngành <strong>Công Nghệ Thông tin tại Đại học Sư Phạm Kỹ Thuật - Đại học Đà Nẵng </strong>. Trong quá trình học, tôi được làm quen với lập trình cơ bản, mạng máy tính, hệ điều hành và thiết kế web. 
+     Đây là nền tảng giúp tôi hiểu cách một hệ thống hoạt động trước khi tìm cách bảo vệ nó. Tôi đặc biệt quan tâm đến an toàn thông tin, nhất là công việc giám sát tại trung tâm điều hành an ninh: 
+     đọc log, phân loại cảnh báo, tìm dấu hiệu bất thường và ghi chép sự cố rõ ràng. Thời gian tới, tôi muốn thực hành nhiều hơn với công cụ phân tích gói tin và hệ thống quản lý log, đồng thời cải thiện khả năng đọc tài liệu tiếng Anh. 
+     Về lâu dài, tôi định hướng trở thành chuyên viên phân tích và ứng phó sự cố.</p>
+  <div class="luoi">
+    <article class="the"><h3>Học vấn</h3><p>Đại học Sư Phạm Kỹ Thuật - Đại học Đà Nẵng · Ngành Công Nghệ Thông Tin · 2025 - 2029</p></article>
+    <article class="the"><h3>Điểm mạnh</h3><ul><li>Cẩn thận, chú ý chi tiết</li><li>Kiên trì tìm nguyên nhân vấn đề</li></ul></article>
+    <article class="the"><h3>Mục tiêu ngắn hạn</h3><p>Có vị trí thực tập hoặc fresher SOC Analyst (Tier 1) trong 2027.</p></article>
+  </div>
+  <p class="hang"><a href="cv/CV.pdf" target="_blank" class="nut">Xem CV (PDF)</a></p>
+</section>
+
+<section id="ky-nang">
+  <h2>Kỹ năng</h2>
+  <div class="luoi">
+    <article class="the"><h3>Chuyên môn</h3><ul>
+      <li><b>Mạng (TCP/IP)</b>: Nắm chắc kiến thức nền tảng về mạng máy tính qua môn học.</li>
+      <li><b>Linux, Windows</b>: Đang rèn luyện thao tác cơ bản trên hệ điều hành.</li>
+      <li><b>Phân tích log</b>: Đang tìm hiểu cách đọc và nhận diện thông tin trong log</li>
+      <li><b>HTML, CSS, JavaScript</b>: Build up personal portfolio website.</li>
+    </ul></article>
+    <article class="the"><h3>Bổ trợ</h3><ul>
+      <li><b>Làm việc nhóm</b>: Phối hợp thực hiện các bài lab tại trường.</li>
+      <li><b>Viết báo cáo</b>: Trình bày kết quả bài tập và thực hành môn học.</li>
+      <li><b>Quản lý thời gian</b>: Lập kế hoạch và hoàn thành nhiệm vụ học tập.</li>
+    </ul></article>
+  </div>
+</section>
+
+<section id="du-an">
+  <h2>Dự án cá nhân</h2>
+  <p class="hang">
+    <button type="button" class="loc chon" data-loc="tatca">Tất cả</button>
+    <button type="button" class="loc" data-loc="web">Website</button>
+    <button type="button" class="loc" data-loc="baomat">Bảo mật</button>
+  </p>
+  <div class="luoi">
+    <article class="the du-an" data-nhom="web">
+      <img src="images/duan.svg" alt="Minh họa website portfolio">
+      <h3>Website portfolio cá nhân</h3>
+      <p>Mục tiêu: giới thiệu năng lực và dự án.</p>
+      <p>Công nghệ: HTML, CSS, JavaScript</p>
+      <p>Vai trò: [phần bạn đã tự làm]</p>
+      <p><a href="https://github.com/ten-cua-ban/portfolio" target="_blank">Mã nguồn</a></p>
+      <button type="button" class="nut xem">Xem chi tiết</button>
+      <template>
+        <p><b>Bài toán:</b> [cần giải quyết gì]</p>
+        <p><b>Chức năng:</b> menu thu gọn, lọc dự án, hộp thoại, kiểm tra biểu mẫu, giao diện sáng/tối.</p>
+        <p><b>Đóng góp:</b> [phần của bạn]</p>
+        <p><b>Khó khăn và cách xử lý:</b> [điền]</p>
+        <p><b>Bài học:</b> [điền]</p>
+      </template>
+    </article>
+    <article class="the du-an" data-nhom="baomat">
+      <img src="images/duan.svg" alt="Minh họa dự án phân tích log">
+      <h3>[Dự án phân tích log đăng nhập]</h3>
+      <p>Mục tiêu: [điền]</p>
+      <p>Công nghệ: [điền]</p>
+      <p>Vai trò: [điền]</p>
+      <p><a href="https://github.com/ten-cua-ban/phan-tich-log" target="_blank">Mã nguồn</a></p>
+      <button type="button" class="nut xem">Xem chi tiết</button>
+      <template>
+        <p><b>Bài toán:</b> [điền]</p><p><b>Chức năng:</b> [điền]</p><p><b>Đóng góp:</b> [điền]</p>
+        <p><b>Khó khăn và cách xử lý:</b> [điền]</p><p><b>Bài học:</b> [điền]</p>
+      </template>
+    </article>
+    <article class="the du-an" data-nhom="baomat">
+      <img src="images/duan.svg" alt="Minh họa dự án phân tích gói tin">
+      <h3>[Dự án phân tích gói tin]</h3>
+      <p>Mục tiêu: [điền]</p>
+      <p>Công nghệ: [điền]</p>
+      <p>Vai trò: [điền]</p>
+      <p><a href="https://github.com/ten-cua-ban/phan-tich-goi-tin" target="_blank">Mã nguồn</a></p>
+      <button type="button" class="nut xem">Xem chi tiết</button>
+      <template>
+        <p><b>Bài toán:</b> [điền]</p><p><b>Chức năng:</b> [điền]</p><p><b>Đóng góp:</b> [điền]</p>
+        <p><b>Khó khăn và cách xử lý:</b> [điền]</p><p><b>Bài học:</b> [điền]</p>
+      </template>
+    </article>
+  </div>
+  <dialog id="hop-thoai" aria-labelledby="ht-ten">
+    <h3 id="ht-ten"></h3>
+    <div id="ht-noidung"></div>
+    <button type="button" id="ht-dong" class="nut">Đóng</button>
+  </dialog>
+</section>
+
+<section id="hoat-dong">
+  <h2>Học vấn, kinh nghiệm và hoạt động</h2>
+  <ol class="moc">
+    <li><h3>[Năm 1] · Nhập học Đại học Sư Phạm Kỹ Thuật - Đại học Đà Nẵng</h3><p>GPA: 3.87</p></li>
+    <li><h3>[Năm 2] · Bắt đầu con đường SOC - Analyst</h3><p>Bằng cấp liên quan: </p></li>
+  </ol>
+</section>
+
+<section id="lien-he">
+  <h2>Liên hệ</h2>
+  <p>Email: <a href="mailto:email@example.com">dangtranconghuy77@gmail.com</a></p>
+  <p><a href="https://github.com/dangtranconghuy77-cmd" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/huy-dang-8521a7458/" target="_blank">LinkedIn</a></p>
+  <form id="bieu-mau" novalidate>
+    <label for="hoten">Họ tên</label><input type="text" id="hoten"><small></small>
+    <label for="email">Email</label><input type="email" id="email"><small></small>
+    <label for="chude">Chủ đề</label><input type="text" id="chude"><small></small>
+    <label for="noidung">Nội dung</label><textarea id="noidung" rows="5"></textarea><small></small>
+    <button type="submit" class="nut">Gửi</button>
+    <p id="thongbao" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>
+  <p>© <span id="nam"></span> Đặng Trần Công Huy</p>
+  <p><a href="https://github.com/dangtranconghuy77-cmd" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/huy-dang-8521a7458/" target="_blank">LinkedIn</a></p>
+  <button type="button" id="len-dau" class="nut">Về đầu trang</button>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
