@@ -109,6 +109,15 @@ nav.mo {
 
 nav a {
     text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+    background-color: var(--nhan);
+    text-decoration: none;
 }
 
 /* =====================================
