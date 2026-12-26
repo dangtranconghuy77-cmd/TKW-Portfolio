@@ -1,27 +1,16 @@
 "use strict";
-const $ = (s) => document.querySelector(s);
+const lay = (s) => document.querySelector(s);
 
-// 1. Menu thu gon theo kich thuoc man hinh
+// 1. Menu thu gon (man hinh lon da co CSS lo)
 function datMenu(mo) {
-    const menu = $("#menu");
-    const nutMenu = $("#nut-menu");
-
-    // Desktop: menu luon hien thi, khong can nut mo menu
-    if (window.innerWidth >= 1024) {
-        menu.classList.remove("mo");
-        nutMenu.setAttribute("aria-expanded", "false");
-        return;
-    }
-
-    // Mobile va Tablet
-    menu.classList.toggle("mo", mo);
-    nutMenu.textContent = mo ? "Đóng menu" : "Mở menu";
-    nutMenu.setAttribute("aria-expanded", mo);
+    lay("#menu").classList.toggle("mo", mo);
+    lay("#nut-menu").textContent = mo ? "Đóng menu" : "Mở menu";
+    lay("#nut-menu").setAttribute("aria-expanded", mo);
 }
 
 // Bam nut de mo hoac dong menu
-$("#nut-menu").addEventListener("click", () => {
-    const dangMo = $("#menu").classList.contains("mo");
+lay("#nut-menu").addEventListener("click", () => {
+    const dangMo = lay("#menu").classList.contains("mo");
     datMenu(!dangMo);
 });
 
@@ -29,14 +18,6 @@ $("#nut-menu").addEventListener("click", () => {
 document.querySelectorAll("#menu a").forEach((a) =>
     a.addEventListener("click", () => datMenu(false))
 );
-
-// Khi thay doi kich thuoc man hinh
-window.addEventListener("resize", () => {
-    if (window.innerWidth >= 1024) {
-        datMenu(false);
-    }
-});
-
 
 // 2. Loc du an
 function locDuAn(nut) {
@@ -58,17 +39,19 @@ document.querySelectorAll(".loc").forEach((n) =>
 
 // 3. Chi tiet du an
 function moChiTiet(duAn) {
-    $("#ht-ten").textContent = duAn.querySelector("h3").textContent;
-    $("#ht-noidung").innerHTML = duAn.querySelector("template").innerHTML;
-    $("#hop-thoai").showModal();
+    lay("#ht-ten").textContent = duAn.querySelector("h3").textContent;
+    lay("#ht-noidung").textContent = "";
+    lay("#ht-noidung").appendChild(duAn.querySelector("template").content.cloneNode(true));
+    lay("#hop-thoai").showModal();
+    lay("#hop-thoai").scrollTop = 0;
 }
 
 document.querySelectorAll(".xem").forEach((n) =>
     n.addEventListener("click", () => moChiTiet(n.closest(".du-an")))
 );
 
-$("#ht-dong").addEventListener("click", () =>
-    $("#hop-thoai").close()
+lay("#ht-dong").addEventListener("click", () =>
+    lay("#hop-thoai").close()
 );
 
 
@@ -106,17 +89,18 @@ function guiBieuMau(e) {
         }
     });
 
-    $("#tb-tieude").textContent = hopLe ? "✅ Thành công" : "⚠️ Chưa gửi được";
-    $("#tb-noidung").textContent = hopLe
-        ? "Dữ liệu đã nhập hợp lệ."
+    lay("#tb-tieude").textContent = hopLe ? "✅ Dữ liệu hợp lệ" : "⚠️ Dữ liệu chưa hợp lệ";
+    lay("#tb-noidung").textContent = hopLe
+        ? "Dữ liệu đã nhập hợp lệ. Đây là biểu mẫu mô phỏng, thông tin chưa được gửi."
         : "Vui lòng kiểm tra lại các ô đang báo lỗi.";
-    $("#thongbao-noi").showModal();
+    lay("#thongbao-noi").showModal();
 }
 
-$("#bieu-mau").addEventListener("submit", guiBieuMau);
+lay("#bieu-mau").addEventListener("submit", guiBieuMau);
 
-$("#bieu-mau").addEventListener("input", () =>
-    $("#thongbao").textContent = ""
+// Go lai thi xoa loi cua o do
+document.querySelectorAll("#bieu-mau input, #bieu-mau textarea").forEach((o) =>
+    o.addEventListener("input", () => o.nextElementSibling.textContent = "")
 );
 
 
@@ -124,7 +108,7 @@ $("#bieu-mau").addEventListener("input", () =>
 function datGiaoDien(sang) {
     document.body.classList.toggle("sang", sang);
 
-    $("#nut-giaodien").textContent = sang
+    lay("#nut-giaodien").textContent = sang
         ? "🌙"
         : "🔅";
 }
@@ -137,18 +121,18 @@ function doiGiaoDien() {
     localStorage.setItem("giaodien", sang ? "sang" : "toi");
 }
 
-$("#nut-giaodien").addEventListener("click", doiGiaoDien);
+lay("#nut-giaodien").addEventListener("click", doiGiaoDien);
 
 // Lay giao dien da luu
 datGiaoDien(localStorage.getItem("giaodien") === "sang");
 
 
 // 6. Ve dau trang va nam hien tai
-$("#len-dau").addEventListener("click", () =>
+lay("#len-dau").addEventListener("click", () =>
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     })
 );
 
-$("#nam").textContent = new Date().getFullYear();
+lay("#nam").textContent = new Date().getFullYear();

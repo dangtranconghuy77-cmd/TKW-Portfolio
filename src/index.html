@@ -3,33 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio cá nhân của một fresher SOC Analyst">
-<title>Portfolio SOC Analyst</title>
+<meta name="description" content="Portfolio của Đặng Trần Công Huy, sinh viên Công nghệ Thông tin định hướng SOC Analyst">
+<title>Đặng Trần Công Huy - Portfolio SOC Analyst</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <a href="#trang-chu" class="logo">Đặng Trần Công Huy - SOC Analyst</a>
+  <a href="#trang-chu">Đặng Trần Công Huy</a>
   <button type="button" id="nut-menu" aria-expanded="false" aria-controls="menu">Mở menu</button>
   <nav id="menu">
     <a href="#trang-chu">Trang chủ</a>
     <a href="#gioi-thieu">Giới thiệu</a>
     <a href="#ky-nang">Kỹ năng</a>
     <a href="#du-an">Dự án</a>
+    <a href="#hoat-dong">Hoạt động</a>
     <a href="#lien-he">Liên hệ</a>
     <a href="CV_Dang_Tran_Cong_Huy_Song_Ngu.pdf" download>Tải CV</a>
     <button type="button" id="nut-giaodien">🔅</button>
   </nav>
 </header>
 <main>
-<section id="trang-chu" class="hero">
+<section id="trang-chu">
   <div>
     <h1>Đặng Trần Công Huy</h1>
-    <p class="vai-tro">Fresher SOC Analyst</p>
-    <p>Tôi là fresher định hướng SOC Analyst, đang rèn luyện kỹ năng giám sát cảnh báo, phân tích log và xử lý sự cố, với mong muốn góp phần bảo vệ hệ thống của doanh nghiệp.</p>
-    <p class="hang"><a href="#du-an" class="nut">Xem dự án</a> <a href="#lien-he" class="nut phu">Liên hệ</a></p>
+    <p>Sinh viên Công nghệ Thông tin — Định hướng SOC Analyst</p>
+    <p>Tôi là sinh viên định hướng SOC Analyst, đang rèn luyện kỹ năng giám sát cảnh báo, phân tích log và xử lý sự cố, với mong muốn góp phần bảo vệ hệ thống của doanh nghiệp.</p>
+    <p class="hang"><a href="#du-an" class="nut">Xem dự án</a> <a href="#lien-he" class="nut">Liên hệ</a></p>
   </div>
-  <img class="avatar" src="avt.jpg" alt="avatar">
+  <img src="avt.jpg" alt="Ảnh đại diện Đặng Trần Công Huy">
 </section>
 
 <section id="gioi-thieu">
@@ -52,8 +53,11 @@
     <article class="the"><h3>Chuyên môn</h3><ul>
       <li><b>Mạng (TCP/IP)</b>: Nắm chắc kiến thức nền tảng về mạng máy tính qua môn học.</li>
       <li><b>Linux, Windows</b>: Đang rèn luyện thao tác cơ bản trên hệ điều hành.</li>
-      <li><b>Phân tích log</b>: Đang tìm hiểu cách đọc và nhận diện thông tin trong log</li>
-      <li><b>HTML, CSS, JavaScript</b>: Build up personal portfolio website.</li>
+      <li><b>Phân tích log</b>: Đang tìm hiểu; đã thực hành thống kê log mạng trong dự án Network Log Analysis.</li>
+      <li><b>Wireshark</b>: Lọc và phân tích gói tin DNS, TCP, UDP, ICMP.</li>
+      <li><b>Python</b>: Viết chương trình đọc file CSV và xuất báo cáo TXT.</li>
+      <li><b>Git, GitHub</b>: Lưu trữ và chia sẻ mã nguồn các dự án.</li>
+      <li><b>HTML, CSS, JavaScript</b>: Xây dựng website portfolio cá nhân này.</li>
     </ul></article>
     <article class="the"><h3>Bổ trợ</h3><ul>
       <li><b>Làm việc nhóm</b>: Phối hợp thực hiện các bài lab tại trường.</li>
@@ -75,10 +79,15 @@
     <article class="the du-an" data-nhom="web">
       <img src="minhhoa1.png" alt="Minh họa website portfolio">
       <h3>Website portfolio cá nhân</h3>
-      <p>Mục tiêu: giới thiệu năng lực và dự án.</p>
-      <p>Công nghệ: HTML, CSS, JavaScript</p>
-      <p><a href="https://github.com/dangtranconghuy77-cmd/TKW-Portfolio.git" target="_blank">Mã nguồn</a></p>
-      <button type="button" class="nut xem">Xem chi tiết</button>
+      <p><strong>Mục tiêu</strong> giới thiệu năng lực và dự án.</p>
+      <p><strong>Công nghệ</strong>: HTML, CSS, JavaScript</p>
+      <p><strong>Vai trò</strong>: Cá nhân thực hiện phân tích, thiết kế và lập trình.</p>
+      <p><strong>Nguồn gốc</strong>: Bài tập cuối kì học phần Thiết kế web.</p>
+      <p><strong>Mức độ hoàn thiện</strong>: 100% các chức năng đã được đề ra</p>
+      <div class="hang-duoi">
+        <a href="https://github.com/dangtranconghuy77-cmd/TKW-Portfolio.git" target="_blank">Mã nguồn</a>
+        <button type="button" class="nut xem">Xem chi tiết</button>
+      </div>
       <template>
         <p><b>Bài toán:</b> Xây dựng website portfolio cá nhân nhằm giới thiệu thông tin, kỹ năng, định hướng nghề nghiệp và các dự án học tập trong lĩnh vực Công nghệ thông tin, đặc biệt là An toàn thông tin.</p>
         <p><b>Chức năng:</b> menu thu gọn, lọc dự án, hộp thoại, kiểm tra biểu mẫu, giao diện sáng/tối.</p>
@@ -88,12 +97,17 @@
       </template>
     </article>
     <article class="the du-an" data-nhom="baomat">
-      <img src="minhhoa2.jpe" alt="Minh họa dự án phân tích log">
+      <img src="minhhoa4.png" alt="Minh họa dự án phân tích gói tin bằng Wireshark">
       <h3>Network Traffic Analysis with Wireshark</h3>
-      <p>Mục tiêu: Hiểu và quan sát hoạt động giao tiếp mạng.</p>
-      <p>Công nghệ: Wireshark.</p>
-      <p><a href="https://github.com/dangtranconghuy77-cmd/wireshark-network-traffic-analysis.git" target="_blank">Mã nguồn</a></p>
-      <button type="button" class="nut xem">Xem chi tiết</button>
+      <p><strong>Mục tiêu</strong>: Hiểu và quan sát hoạt động giao tiếp mạng.</p>
+      <p><strong>Công nghệ</strong>: Wireshark.</p>
+      <p><strong>Vai trò</strong>: Cá nhân thu thập, phân tích gói tin và viết báo cáo.</p>
+      <p><strong>Nguồn gốc</strong>: Bài tập cá nhân khi học mạng máy tính</p>
+      <p><strong>Mức độ hoàn thiện</strong>: 100% các chức năng đã đề ra</p>
+       <div class="hang-duoi">
+        <a href="https://github.com/dangtranconghuy77-cmd/wireshark-network-traffic-analysis.git" target="_blank">Mã nguồn</a>
+        <button type="button" class="nut xem">Xem chi tiết</button>
+      </div>
       <template>
         <p><b>Bài toán:</b> Tìm hiểu và phân tích lưu lượng mạng được tạo ra trong quá trình sử dụng máy tính, nhằm hiểu cách các thiết bị giao tiếp thông qua những giao thức mạng phổ biến và cách quan sát thông tin trong các gói tin.</p>
         <p><b>Chức năng:</b> Thu thập lưu lượng mạng bằng Wireshark; sử dụng Display Filter để lọc và phân tích các giao thức DNS, TCP, UDP, ICMP; quan sát quá trình TCP Three-Way Handshake và thống kê giao thức bằng Protocol Hierarchy.</p>
@@ -103,20 +117,28 @@
       </template>
     </article>
     <article class="the du-an" data-nhom="baomat">
-      <img src="images/duan.svg" alt="Minh họa dự án phân tích gói tin">
-      <h3>[Dự án phân tích gói tin]</h3>
-      <p>Mục tiêu: [điền]</p>
-      <p>Công nghệ: [điền]</p>
-      <p><a href="https://github.com/ten-cua-ban/phan-tich-goi-tin" target="_blank">Mã nguồn</a></p>
-      <button type="button" class="nut xem">Xem chi tiết</button>
+      <img src="minhhoa3.png" alt="Minh họa dự án phân tích log mạng bằng Python">
+      <h3>Network Log Analysis with Python</h3>
+      <p><strong>Mục tiêu</strong>: Xây dựng chương trình Python đọc, thống kê và phân tích dữ liệu log mạng từ file CSV.</p>
+      <p><strong>Công nghệ</strong>: Python, CSV, VS Code, collections, os.</p>
+      <p><strong>Vai trò</strong>: Cá nhân tạo dữ liệu mẫu, lập trình và xuất báo cáo.</p>
+      <p><strong>Nguồn gốc</strong>: Tự học</p>
+      <p><strong>Mức độ hoàn thiện</strong>: 100% các chức năng đã đề ra</p>
+      <div class="hang-duoi">
+        <a href="https://github.com/dangtranconghuy77-cmd/network-log-analysis-python.git" target="_blank">Mã nguồn</a>
+        <button type="button" class="nut xem">Xem chi tiết</button>
+      </div>
       <template>
-        <p><b>Bài toán:</b> [điền]</p><p><b>Chức năng:</b> [điền]</p><p><b>Đóng góp:</b> [điền]</p>
-        <p><b>Khó khăn và cách xử lý:</b> [điền]</p><p><b>Bài học:</b> [điền]</p>
+        <p><b>Bài toán:</b> Dữ liệu log mạng chứa nhiều sự kiện kết nối khác nhau, gây khó khăn khi kiểm tra thủ công. Dự án được xây dựng nhằm tự động hóa việc đọc, thống kê và xác định các sự kiện cần kiểm tra thêm.</p>
+        <p><b>Chức năng:</b> Đọc dữ liệu log từ file CSV; thống kê số lần xuất hiện của từng địa chỉ IP nguồn; phân loại sự kiện theo giao thức TCP, UDP, ICMP; thống kê trạng thái ALLOWED và DENIED; đánh dấu IP có từ 5 sự kiện DENIED trở lên; xuất kết quả phân tích thành file báo cáo TXT.</p>
+        <p><b>Đóng góp:</b> Tự xây dựng chương trình bằng Python, tạo dữ liệu log mẫu, triển khai các chức năng đọc dữ liệu, thống kê, thiết lập quy tắc cảnh báo và xuất báo cáo kết quả.</p>
+        <p><b>Khó khăn và cách xử lý:</b> Gặp khó khăn trong việc đọc và xử lý dữ liệu CSV, thống kê các sự kiện theo từng địa chỉ IP và tổ chức kết quả đầu ra. Khắc phục bằng cách sử dụng csv.DictReader để đọc dữ liệu, collections.Counter để thống kê và xây dựng các điều kiện kiểm tra phù hợp.</p>
+        <p><b>Bài học:</b> Rèn luyện kỹ năng lập trình Python, xử lý dữ liệu CSV, sử dụng Dictionary và Counter để thống kê log. Hiểu thêm cách phân tích sự kiện mạng, xây dựng quy tắc phát hiện dấu hiệu bất thường cơ bản và xuất báo cáo phục vụ quá trình kiểm tra.</p>
       </template>
     </article>
   </div>
   <dialog id="hop-thoai" aria-labelledby="ht-ten">
-    <h3 id="ht-ten"></h3>
+    <h3 id="ht-ten">Chi tiết dự án</h3>
     <div id="ht-noidung"></div>
     <button type="button" id="ht-dong" class="nut">Đóng</button>
   </dialog>
@@ -124,18 +146,18 @@
 
 <section id="hoat-dong">
   <h2>Học vấn, kinh nghiệm và hoạt động</h2>
-  <ol class="moc">
-    <li><h3>[Năm 1] · Nhập học Đại học Sư Phạm Kỹ Thuật - Đại học Đà Nẵng</h3><p>GPA: 3.87</p></li>
-    <li><h3>[Năm 2] · Bắt đầu con đường SOC - Analyst</h3><p>Bằng cấp liên quan: </p></li>
+  <ol>
+    <li><h3>2025 – 2026 · Bắt đầu con đường Công nghệ Thông tin</h3><p>Đại học Sư Phạm Kỹ Thuật - Đại học Đà Nẵng, GPA: 3.87/4.0</p><p>Nhận được học bổng khuyến khích học tập của 2 kì năm 1</p></li>
+    <li><h3>2026 – nay · Bắt đầu con đường SOC Analyst</h3><p>Hoạt động: Tự học các kiến thức nền tảng của SOC Analyst.</p><p>Kết quả: Bước đầu thực hành phân tích gói tin bằng Wireshark và thống kê log mạng bằng Python.</p></li>
+    <li><h3>12/2026 · Bài tập cuối kì học phần Thiết kế web</h3><p>Xây dựng website portfolio cá nhân bằng HTML, CSS và JavaScript.</p></li>
   </ol>
 </section>
 
 <section id="lien-he">
-  <div class="lh-thongtin">
+  <div>
   <h2>Liên hệ</h2>
-  <p>🖂: <a href="mailto:dangtranconghuy77@gmail.com" target="_blank">dangtranconghuy77@gmail.com</a></p>
-  <p>ⓕ: <a href="https://www.facebook.com/angtranconghuy/" target="_blank">Đặng Trần Công Huy</a></p>
-  <p>TikTok: <a href="https://www.tiktok.com/@akao_akito?lang=vi-VN" target="_blank">haniel.</a></p>
+  <p>Email: <a href="mailto:dangtranconghuy77@gmail.com" target="_blank">dangtranconghuy77@gmail.com</a></p>
+  <p>Facebook: <a href="https://www.facebook.com/angtranconghuy/" target="_blank">Đặng Trần Công Huy</a></p>
   <p><a href="https://github.com/dangtranconghuy77-cmd" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/huy-dang-8521a7458/" target="_blank">LinkedIn</a></p>
   <p class="hang"><a href="CV_Dang_Tran_Cong_Huy_Song_Ngu.pdf" download class="nut">Tải CV</a></p>
   </div>
@@ -145,10 +167,9 @@
     <label for="chude">Chủ đề</label><input type="text" id="chude"><small></small>
     <label for="noidung">Nội dung</label><textarea id="noidung" rows="5"></textarea><small></small>
     <button type="submit" class="nut">Gửi</button>
-    <p id="thongbao" role="status"></p>
   </form>
   <dialog id="thongbao-noi" aria-labelledby="tb-tieude">
-  <h3 id="tb-tieude"></h3>
+  <h3 id="tb-tieude">Thông báo</h3>
   <p id="tb-noidung"></p>
   <form method="dialog">
     <button type="submit" class="nut">Đóng</button>
@@ -159,6 +180,7 @@
 <footer>
   <p>© <span id="nam"></span> Đặng Trần Công Huy</p>
   <p><a href="https://github.com/dangtranconghuy77-cmd" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/huy-dang-8521a7458/" target="_blank">LinkedIn</a></p>
+  <p>Nguồn hình ảnh: Ảnh đại diện do tác giả tự chụp; 2 ảnh minh họa dự án được tạo bằng AI (chat GPT).</p>
   <button type="button" id="len-dau" class="nut">Về đầu trang</button>
 </footer>
 <script src="script.js"></script>

@@ -10,6 +10,7 @@
     --chu-phu: #CBD5E1;
     --nhan: #4F46E5;
     --vien: #293650;
+    --loi: #FCA5A5;
 }
 
 /* GIAO DIEN SANG */
@@ -21,6 +22,7 @@ body.sang {
     --chu: #0F172A;
     --chu-phu: #475569;
     --vien: #D5D9E5;
+    --loi: #B91C1C;
 }
 
 
@@ -81,16 +83,11 @@ header {
     transition: background-color 0.3s;
 }
 
-/* LOGO */
+/* TEN O DAU TRANG */
 
-.logo {
+header > a {
     font-weight: bold;
     text-decoration: none;
-    color: var(--chu);
-}
-
-.logo:hover {
-    color: var(--nhan);
 }
 
 /* MENU */
@@ -112,13 +109,7 @@ nav.mo {
 
 nav a {
     text-decoration: none;
-    transition: color 0.3s;
 }
-
-nav a:hover {
-    color: var(--nhan);
-}
-
 
 /* =====================================
    4. BUTTON VA FORM
@@ -170,7 +161,7 @@ button,
 
 /* NUT PHU */
 
-.nut.phu {
+#trang-chu a + a {
     background-color: transparent;
     color: var(--chu);
 }
@@ -182,11 +173,12 @@ button:hover {
     transform: translateY(-2px);
 }
 
-.nut:not(.phu):hover {
+.nut:hover {
     background-color: #3730A3;
+    text-decoration: none;
 }
 
-.nut.phu:hover {
+#trang-chu a + a:hover {
     background-color: var(--the-hover);
     color: var(--chu);
 }
@@ -195,6 +187,11 @@ button:hover {
 
 a:hover {
     text-decoration: underline;
+}
+
+input:hover,
+textarea:hover {
+    background-color: var(--the-hover);
 }
 
 /* FOCUS */
@@ -215,7 +212,6 @@ textarea:focus-visible {
 
 section,
 footer {
-    width: 100%;
     max-width: 1100px;
 
     margin: 0 auto;
@@ -261,7 +257,7 @@ ol {
    MOBILE: NOI DUNG VA ANH XEP DOC
 ===================================== */
 
-.hero {
+#trang-chu {
     display: grid;
     grid-template-columns: 1fr;
 
@@ -273,7 +269,7 @@ ol {
 
 /* VAI TRO */
 
-.vai-tro {
+#trang-chu h1 + p {
     display: inline-block;
 
     margin: 12px 0;
@@ -281,14 +277,27 @@ ol {
     font-size: 1.25rem;
     font-weight: bold;
 
-    color: var(--nhan);
+    color: var(--chu);
 
     border-bottom: 4px solid var(--nhan);
 }
 
+/* CON TRO NHAP NHAY */
+
+#trang-chu h1 + p::after {
+    content: "_";
+    animation: nhay 1s infinite;
+}
+
+@keyframes nhay {
+    50% {
+        opacity: 0;
+    }
+}
+
 /* ANH DAI DIEN */
 
-.avatar {
+#trang-chu img {
     width: 190px;
     height: auto;
 
@@ -302,7 +311,7 @@ ol {
     transition: transform 0.3s;
 }
 
-.avatar:hover {
+#trang-chu img:hover {
     transform: scale(1.03);
 }
 
@@ -366,37 +375,32 @@ ol {
 
 /* AN CAC PHAN TU */
 
-.an {
-    display: none;
-}
-
-
 /* =====================================
    8. DU AN
 ===================================== */
 
 .du-an {
-    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
-.du-an h3 {
-    color: var(--chu);
+.du-an.an {
+    display: none;
+}
+
+.hang-duoi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 16px;
 }
 
 .du-an a {
-    color: var(--nhan);
     font-weight: bold;
 }
-
-.loc {
-    cursor: pointer;
-}
-
-.loc.chon {
-    color: #FFFFFF;
-    background-color: var(--nhan);
-}
-
 
 /* =====================================
    9. HOP THOAI DU AN
@@ -425,7 +429,6 @@ dialog::backdrop {
 }
 
 dialog h3 {
-    color: var(--chu);
     margin-bottom: 15px;
 }
 
@@ -438,27 +441,22 @@ dialog p {
    10. MOC THOI GIAN
 ===================================== */
 
-.moc {
+#hoat-dong ol {
     list-style: none;
 
     border-left: 3px solid var(--nhan);
 }
 
-.moc li {
+#hoat-dong li {
     margin-bottom: 24px;
     padding-left: 15px;
 }
-
-.moc h3 {
-    color: var(--chu);
-}
-
 
 /* =====================================
    11. FORM LIEN HE
 ===================================== */
 
-form {
+#bieu-mau {
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -467,7 +465,7 @@ form {
     margin-top: 20px;
 }
 
-form label {
+label {
     margin-top: 10px;
     font-weight: bold;
 }
@@ -475,13 +473,6 @@ form label {
 input,
 textarea {
     width: 100%;
-    background-color: var(--the);
-    color: var(--chu);
-}
-
-input::placeholder,
-textarea::placeholder {
-    color: var(--chu-phu);
 }
 
 textarea {
@@ -490,6 +481,7 @@ textarea {
 
 small {
     min-height: 22px;
+    color: var(--loi);
     font-weight: bold;
 }
 
@@ -499,12 +491,6 @@ small {
     max-width: 360px;
     text-align: center;
 }
-
-#thongbao-noi form {
-    align-items: center;
-    margin: 0 auto;
-}
-
 
 /* =====================================
    12. FOOTER
@@ -519,11 +505,6 @@ footer {
 footer p {
     margin-bottom: 10px;
 }
-
-footer a {
-    color: var(--nhan);
-}
-
 
 /* =====================================
    13. TABLET
@@ -541,9 +522,8 @@ footer a {
         padding: 56px 24px;
     }
 
-    .hero {
+    #trang-chu {
         grid-template-columns: 3fr 2fr;
-        min-height: 80vh;
     }
 
     h1 {
@@ -554,9 +534,8 @@ footer a {
         font-size: 1.75rem;
     }
 
-    .avatar {
+    #trang-chu img {
         width: 260px;
-        height: auto;
     }
 
     .luoi {
@@ -601,9 +580,6 @@ footer a {
         grid-template-columns: repeat(2, 1fr);
     }
 
-}
-
-@media only screen and (min-width: 1024px) {
 
     #lien-he {
         display: grid;
@@ -612,7 +588,7 @@ footer a {
         align-items: start;
     }
 
-    #lien-he form {
+    #bieu-mau {
         margin-top: 0;
     }
 
